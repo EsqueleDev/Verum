@@ -1,0 +1,130 @@
+.page-container{
+    background-color: light-dark(var(--bs-gray-100), var(--bs-gray-950));
+}
+
+.post-container{
+    overflow-y: scroll;
+}
+
+.chip{
+    cursor: pointer;
+}
+
+.post:first-of-type{
+    border-top: 1px light-dark(var(--bs-gray-500), var(--bs-gray-600)) solid;
+    padding-top: 12px;
+}
+
+.post:last-of-type{
+    border-bottom: none;
+}
+
+.profile-pic{
+    border-radius: 50%;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.selection{
+    display: flex;
+    gap: 6px;
+    overflow-x: scroll;
+    height: 48px;
+}
+
+.post{
+    margin: 12px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px light-dark(var(--bs-gray-500), var(--bs-gray-600)) solid;
+}
+
+.post-image{
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100%; 
+    margin: 12px 0;
+}
+
+.post-buttons{
+    width: 100%;
+}
+
+.bottom-bar{
+    position: fixed;
+    bottom: 0px;
+    width: 100vw;
+    margin: 0;
+    background: light-dark(var(--bs-gray-100), var(--bs-gray-950));
+    height: 64px;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    border-top: 1px light-dark(var(--bs-gray-500), var(--bs-gray-600)) solid;
+}
+
+@media (min-width: 600px) {
+    .post{
+        max-width: calc(100% - 24px); 
+    }
+
+    .post-container{
+        margin: 24px;
+    }
+
+    .page-container{
+        background-color: light-dark(var(--bs-gray-100), var(--bs-gray-950));
+        width: 80vw;
+        margin: auto;
+        margin-top: 24px;
+        border-radius: 25px;
+        height: calc(85vh - 24px);
+    }
+
+    .container-feed{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .nav-mobile{
+        display: none;
+    }
+
+    .bottom-bar{
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .post{
+        max-width: 100%; 
+    }
+
+    .post-container{
+        padding: 24px;
+    }
+
+    .post{
+        width: 100%;
+    }
+
+    .aditional-desktop-container{
+        display: none;
+    }
+
+    .navbar{
+        display: none;
+    }
+
+    .nav-mobile{
+        border-bottom: 1px light-dark(var(--bs-gray-500), var(--bs-gray-600)) solid;
+        display: block;
+    }
+    
+    .page-container{
+        width: 100vw;
+        height: 100vh;
+    }
+}

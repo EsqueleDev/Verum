@@ -1,0 +1,30 @@
+body{
+    background-color: light-dark(var(--bs-violet-050), var(--bs-violet-800));
+}
+
+nav {
+    background-color: light-dark(var(--bs-violet-100), var(--bs-violet-950));
+}
+
+.theme-secondary{
+    background-color: light-dark(var(--bs-violet-200), var(--bs-violet-975));
+    border-color: light-dark(var(--bs-violet-200), var(--bs-violet-975));
+}
+
+.form-control{
+    background-color: light-dark(var(--bs-violet-200), var(--bs-violet-975));
+    border-color: light-dark(var(--bs-violet-500), var(--bs-violet-600));
+}
+
+.chip.theme-accent{
+    cursor: pointer;
+    color: light-dark(black, aliceblue);
+    background-color: light-dark(var(--bs-violet-100), var(--bs-violet-950));
+    border-color: light-dark(var(--bs-violet-500), var(--bs-violet-300));
+}
+
+.chip.active{
+    color: light-dark(black, aliceblue);
+    background-color: light-dark(var(--bs-violet-300), var(--bs-violet-500));
+    border-color: light-dark(var(--bs-violet-300), var(--bs-violet-500));
+}
